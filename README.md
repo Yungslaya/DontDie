@@ -6,6 +6,10 @@ A survival helper for **World of Warcraft: Forever**. It warns you before a bad 
 
 Type **/dontdie**.
 
+[![Watch the video: Know before you pull](https://img.youtube.com/vi/ajLRXaHC4Bg/maxresdefault.jpg)](https://youtu.be/ajLRXaHC4Bg)
+
+**[Watch the video on YouTube](https://youtu.be/ajLRXaHC4Bg)**
+
 ## Before the fight
 - **Danger call.** Look at a mob (target it or point at it) and see CAREFUL or DON'T, with up to two reasons.
 - **Known killers.** Mobs that killed the most players on Classic Hardcore realms are marked, and a tip names the ones around your level when you enter a zone.
