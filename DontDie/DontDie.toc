@@ -2,9 +2,9 @@
 ## Title: Don't |cffff4d3dDie|r
 ## Notes: Warns you before a bad pull, helps you get out, and shows what killed you. Type /dontdie
 ## Author: Yungslaya
-## Version: 1.0.0
+## Version: 1.0.1
 ## SavedVariables: DontDieDB
-## IconTexture: Interface\Icons\INV_Misc_Bone_Skull_01
+## IconTexture: Interface\AddOns\DontDie\Media\icon.tga
 ## AddonCompartmentFunc: DontDie_OnCompartment
 
 Data.lua

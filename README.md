@@ -50,4 +50,5 @@ Type **/dontdie**.
 `/dontdie` window, `/dontdie move` move the alerts, `/dontdie reset` first spots, `/dontdie last` last death
 
 ## What's new
+- **1.0.1:** A new icon, and the maker is now called Undergeared. Fully restart WoW after updating.
 - **1.0.0:** First release. Fully restart WoW.
